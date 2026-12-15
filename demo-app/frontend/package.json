@@ -10,11 +10,11 @@
     "@emotion/styled": "^11.14.1",
     "axios": "^1.6.2",
     "framer-motion": "^12.23.24",
-    "lucide-react": "^0.555.0",
+    "lucide-react": "^0.556.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0",
+    "react-dom": "^19.2.1",
     "react-markdown": "^10.1.0",
-    "react-router-dom": "^7.9.4",
+    "react-router-dom": "^7.10.1",
     "web-vitals": "^5.1.0"
   },
   "devDependencies": {
@@ -22,15 +22,15 @@
     "@types/node": "^24.10.1",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^5.1.1",
+    "@vitejs/plugin-react": "^5.1.2",
     "autoprefixer": "^10.4.21",
     "eslint": "^9.29.0",
     "eslint-config-prettier": "^10.1.8",
     "postcss": "^8.5.6",
     "prettier": "^3.7.1",
-    "tailwindcss": "^3.4.18",
+    "tailwindcss": "^4.1.17",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.48.0",
+    "typescript-eslint": "^8.48.1",
     "vite": "^7.2.4"
   },
   "scripts": {
